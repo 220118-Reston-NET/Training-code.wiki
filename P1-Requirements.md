@@ -13,9 +13,11 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
    and store it in a very secure manner)
    * Another way is using libraries in C# that will encrypt a password into some hash value based on some key you 
    defined and only you have access to and also decrypt it that way
-* Display details of an order
+* Display details of an order for a customer (not required for a store)
   * I do mean details, not just the IDs
-  * It should list the items they brought and what store they got it from
+  * It should list the items they brought and how much they cost based on the quantity they brought (Ex: 10 Pencil = 10*$2.99 = $29.9)
+  * It should list what store they ordered from
+  * It should show the total costs of all the products combined
 * Place orders to store locations for customers
 * View order history of customer
   * Must be able to sort it via the date it was created and the total cost
