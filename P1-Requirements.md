@@ -11,7 +11,8 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
    * With username and password (They don't need to be encrypted and can be stored only in the database)
    * If you want a challenge, you can use ASP.NET identity (the official libraries used to manage user credentials 
    and store it in a very secure manner)
-   * Another way is using libraries in C# that will encrypt a password into some hash value and also decrypt it
+   * Another way is using libraries in C# that will encrypt a password into some hash value based on some key you 
+   defined and only you have access to and also decrypt it that way
 * Display details of an order
   * I do mean details, not just the IDs
   * It should list the items they brought and what store they got it from
