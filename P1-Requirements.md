@@ -7,7 +7,7 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 ## Functionality:
 * Add a new customer
 * Search for a customer
-* Verify customer credentials
+* Verify customer/manager credentials
    * With username and password (They don't need to be encrypted and can be stored only in the database)
    * If you want a challenge, you can use ASP.NET identity (the official libraries used to manage user credentials 
    and store it in a very secure manner)
