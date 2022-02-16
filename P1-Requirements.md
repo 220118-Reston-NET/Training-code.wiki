@@ -2,28 +2,30 @@
 ### Into the Web
 
 ## Overview:
-The store app is a software that helps customers purchase products from your business. Designed with functionality that would make virtual shopping much simpler! We will deploy a web service in the cloud to interface with your backend to do all 
+Creating a Rest API using ASP.NET framework and deploying it as a web service using DevOps. Certain functionalities are changed so make sure you check everything listed.
 
 ## Functionality:
 * Add a new customer
 * Search for a customer
 * Verify customer credentials
    * With username and password
+   * If you want a challenge, you can use ASP.NET identity (the official libraries used to manage user credentials 
+   and store it in a very secure manner)
+   * Another way is using libraries in C# that will encrypt a password into some hash value and also decrypt it
 * Display details of an order
+  * I do mean details, not just the IDs
+  * It should list the items they brought and what store they got it from
 * Place orders to store locations for customers
 * View order history of customer
+  * Must be able to sort it via the date it was created and the total cost
+  * Might be useful to look into DateTime datatype in C# and in SQL
 * View order history of location
+  * Must be able to sort it via the date it was created and the total cost
 * View location inventory
 * The customer should be able to purchase multiple products
-* Order histories should have the option to be sorted by date (latest to oldest and vice versa) or cost (least expensive to most expensive)
+  * Make sure validation is set so you cannot buy more than the quantity listed in the store's inventory
 * The manager should be able to replenish inventory
-
-## Models:
-* Customer
-* Location
-* Orders
-* Product
-#### Note: add as much models as you would need for your design
+  * Manager is a separate entity from a Customer
 
 ## Additional requirements:
 * Exception Handling
@@ -34,21 +36,21 @@ The store app is a software that helps customers purchase products from your bus
 * DB methods should be tested
 * Data should be persisted, (no data should be hard coded)
 * You should use PostgreSQL DB
+  * This is debatable at the moment, for now do it on SQL Server
 * Use code first approach to establish a connection to your DB
 * WebApp should be deployed using Azure App Services
-* A CI/CD pipeline should be established use Azure Pipelines
-* Use ASP.NET MVC for the UI
+* A CI/CD pipeline should be established using Github actions
 * DB structure should be 3NF
 * Should have an ER Diagram
 * Code should have xml documentation
 
 Tech Stack:
 * C#
-* PostgreSQL DB
-* EF Core
+* PostgreSQL DB (maybe)
+* ADO.NET
 * Xunit
+* Moq
 * Serilog or Nlog
 * Azure 
 * Azure DevOps
-* ASP.NET MVC
-
+* ASP.NET webapi
