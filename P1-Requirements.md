@@ -2,11 +2,13 @@
 ### Into the Web
 
 ## Overview:
-The store app is a software that helps customers purchase products from your business. Designed with functionality that would make virtual shopping much simpler!
+The store app is a software that helps customers purchase products from your business. Designed with functionality that would make virtual shopping much simpler! We will deploy a web service in the cloud to interface with your backend to do all 
 
 ## Functionality:
 * Add a new customer
-* Search customers by name
+* Search for a customer
+* Verify customer credentials
+   * With username and password
 * Display details of an order
 * Place orders to store locations for customers
 * View order history of customer
