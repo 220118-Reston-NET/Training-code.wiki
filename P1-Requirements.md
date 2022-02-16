@@ -2,7 +2,7 @@
 ### Into the Web
 
 ## Overview:
-Creating a Rest API using ASP.NET framework and deploying it as a web service using DevOps. Certain functionalities are changed so make sure you check everything listed.
+Creating a Rest API using ASP.NET framework and deploying it as a web service using DevOps. Every change you make on your remote repo will automatically build, test, and deploy your app into a web service. Certain functionalities are changed so make sure you check everything listed.
 
 ## Functionality:
 * Add a new customer
@@ -28,19 +28,17 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 * The customer should be able to purchase multiple products
   * Make sure validation is set so you cannot buy more than the quantity listed in the store's inventory
 * The manager should be able to replenish inventory
-  * Manager is a separate entity from a Customer
+  * Manager is a separate entity from a customer
 
 ## Additional requirements:
 * Exception Handling
 * Input validation
 * Logging (useful ones)
-* At least 20 unit tests:
-* Use Moq and Sqlite for testing
-* DB methods should be tested
+* At least 20 unit tests: (BL must be tested as well)
+* Use Moq for testing
 * Data should be persisted, (no data should be hard coded)
 * You should use PostgreSQL DB
   * This is debatable at the moment, for now do it on SQL Server
-* Use code first approach to establish a connection to your DB
 * WebApp should be deployed using Azure App Services
 * A CI/CD pipeline should be established using Github actions
 * DB structure should be 3NF
