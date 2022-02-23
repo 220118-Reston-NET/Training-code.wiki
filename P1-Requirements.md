@@ -34,7 +34,7 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
 * Exception Handling
 * Input validation
 * Logging (useful ones)
-* At least 20 unit tests: (BL must be tested as well)
+* At least 20 unit tests w/ 50% or above code coverage (BL must be tested as well)
 * Use Moq for testing
 * Data should be persisted, (no data should be hard coded)
 * You should use PostgreSQL DB
