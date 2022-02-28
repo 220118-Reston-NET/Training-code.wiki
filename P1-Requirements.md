@@ -19,6 +19,7 @@ Creating a Rest API using ASP.NET framework and deploying it as a web service us
   * It should list what store they ordered from
   * It should show the total costs of all the products combined
 * Place orders to store locations for customers
+  * Be able to purchase multiple items with one order
 * View order history of customer
   * Must be able to sort it via the date it was created and the total cost
   * Might be useful to look into DateTime datatype in C# and in SQL
