@@ -1,12 +1,13 @@
 Standup form
 
--Name
- -What is done yesterday
- -What they are going to do today
- -What problems/blockers had
- -Escalation
+Name
+ * What is done yesterday
+ * What they are going to do today
+ * What problems/blockers had
+ * Escalation
 
--name
--name
+Name
+* ...
+
 so on...
  
